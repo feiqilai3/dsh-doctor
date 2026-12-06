@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "诊断",
+    "description": "把进程树、插件状态、端口、日志和环境变量收集成一个 zip，让问题可读，而不是靠猜。",
+    "detail": "docs/DETAIL.md"
+  }
+}

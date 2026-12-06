@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Diagnostics",
+    "description": "Collects process tree, plugin states, ports, logs and environment into one zip, so a problem can be read instead of guessed.",
+    "detail": "docs/DETAIL.md"
+  }
+}

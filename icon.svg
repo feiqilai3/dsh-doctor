@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Diagnostics">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d4f7a"/>
+      <stop offset="1" stop-color="#0b2033"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="15" fill="url(#g)"/>
+  <g fill="none" stroke="#8fd8ff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="16" y="14" width="32" height="36" rx="5"/>
+    <path d="M24 24h16"/>
+    <path d="M24 31h9"/>
+    <path d="M24 38h6"/>
+  </g>
+  <g stroke="#5ec9ff" stroke-width="2.6" stroke-linecap="round">
+    <path d="M40 33v9"/>
+    <path d="M36 38h8"/>
+  </g>
+  <circle cx="46" cy="20" r="3.4" fill="#ffd166" stroke="none"/>
+</svg>
