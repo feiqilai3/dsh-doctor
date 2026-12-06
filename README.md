@@ -1,5 +1,7 @@
 # dsh-doctor
 
+**English** · [简体中文](README.zh-CN.md)
+
 A DSH plugin that checks the installation the moment you open its settings page, and bundles the raw data into one zip when you need to hand it to someone.
 
 Nine checks, each with a verdict: one line when it is fine, the exact reason and the offending log line when it is not.
