@@ -19,11 +19,11 @@ It reads. It never writes to your config, never kills a process, never deletes a
 
 Requirements: DSH desktop with the plugin manager (the built-in `plugin_manager` tool), on Windows for the process/port/security checks. No build step — the package is plain ESM and ships no dependencies.
 
-1. Put the package directory somewhere stable, e.g. `D:\plugins\dsh-doctor`. Install it from a copy, not from a temp folder: DSH links the directory into the profile, so removing the folder later breaks the plugin.
+1. Put the package directory somewhere stable, e.g. `%USERPROFILE%\plugins\dsh-doctor`. Install it from a copy, not from a temp folder: DSH links the directory into the profile, so removing the folder later breaks the plugin.
 2. Install it through the host, with the absolute path:
 
    ```
-   plugin_manager(action: "install_bundle", target: "D:\\plugins\\dsh-doctor")
+   plugin_manager(action: "install_bundle", target: "%USERPROFILE%\\plugins\\dsh-doctor")
    ```
 
    Equivalent GUI route: 插件 → 安装 → 本地目录.

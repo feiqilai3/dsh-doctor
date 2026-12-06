@@ -19,11 +19,11 @@
 
 需要：带插件管理器的 DSH 桌面端；进程 / 端口 / 安全软件三项只在 Windows 上有内容。没有构建步骤，纯 ESM、零依赖。
 
-1. 把整个目录放在一个固定位置，比如 `D:\plugins\dsh-doctor`。**要装副本而不是临时目录**：DSH 是把目录链接进 profile 的，以后删了目录插件就废了。
+1. 把整个目录放在一个固定位置，默认就是用户自己的插件目录 `%USERPROFILE%\plugins\dsh-doctor`。**要装副本而不是临时目录**：DSH 是把目录链接进 profile 的，以后删了目录插件就废了。
 2. 用宿主装，给绝对路径：
 
    ```
-   plugin_manager(action: "install_bundle", target: "D:\\plugins\\dsh-doctor")
+   plugin_manager(action: "install_bundle", target: "%USERPROFILE%\\plugins\\dsh-doctor")
    ```
 
    等效的界面路径：插件 → 安装 → 本地目录。
